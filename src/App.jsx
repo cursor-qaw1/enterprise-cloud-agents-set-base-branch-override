@@ -5,6 +5,10 @@ export default function App() {
   const [items, setItems] = useState([])
   const [draft, setDraft] = useState('')
 
+  function handleTestClick() {
+    console.log('Test')
+  }
+
   function addItem(e) {
     e.preventDefault()
     const text = draft.trim()
@@ -30,6 +34,9 @@ export default function App() {
           aria-label="New task"
         />
         <button type="submit">Add</button>
+        <button type="button" onClick={handleTestClick}>
+          Test
+        </button>
       </form>
 
       {items.length === 0 ? (
